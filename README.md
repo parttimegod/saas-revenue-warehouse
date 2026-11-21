@@ -123,3 +123,7 @@ ORDER BY month;
 
 This version assumes month-aligned prices in one currency. It does not
 handle mid-month proration, annual billing, refunds or currency conversion.
+
+## License
+
+MIT
