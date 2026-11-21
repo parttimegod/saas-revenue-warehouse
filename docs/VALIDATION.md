@@ -11,11 +11,10 @@ twice, builds the models, checks the expected results, then rebuilds on
 | Calendar rejection tests | Gaps or a reporting range that starts after the first subscription |
 
 The original version passed on both PostgreSQL versions in
-[run 36841731070](https://github.com/parttimegod/parttimegod/actions/runs/36841731070).
+[run 36841731070](https://github.com/parttimegod/parttimegod/actions/runs/36841731070),
+when this project was a folder in the
+[parttimegod](https://github.com/parttimegod/parttimegod) repository.
 The generated movement table had 240,000 rows.
 
-For the latest revision, use the repository's
-[Actions page](https://github.com/parttimegod/parttimegod/actions/workflows/warehouse.yml).
-The workflow lives at the repository root because this project currently
-sits under `projects/`. The copy inside this directory is for running
-it as a separate repository.
+For the latest revision, use this repository's
+[Actions page](https://github.com/parttimegod/saas-revenue-warehouse/actions/workflows/warehouse.yml).
